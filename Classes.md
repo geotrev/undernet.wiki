@@ -26,7 +26,7 @@ To override a smaller breakpoint visibility modifier, use one at a larger breakp
 
 ### A11y (accessibility / screen readers)
 
-* `.is-visually-hidden`: General-use class to complete hide an element, visually, but leave it accessible to screen readers.
+* `.is-visually-hidden`: General-use class to completely hide an element, visually, but leave it accessible to assistive technology.
 * `.is-visually-hidden-focusable`: Extends `.is-visually-hidden` to allow keyboard focus.
 
 Next: [Mixins ►](mixins)
