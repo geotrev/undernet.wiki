@@ -3,11 +3,14 @@
 * [Download](download)
 * [Configuration](configuration)
 
-### Components
+### Elements
 * [Grid](grid)
 * [Typography](typography)
 * [Buttons](buttons)
 * [Forms](forms)
+
+### Modals
+* [Modals](modals)
 
 ### Helpers / Utilities
 * [Classes](classes)
