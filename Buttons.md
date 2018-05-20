@@ -10,7 +10,7 @@ You should have nearly full control over your button’s various states. You’l
 <input type="button" value="Submit" />
 ```
 
-For `input`, valid `type`s are `button`, `submit`, `reset`, and `file`. If you're using a newer button type that isn't supported by monolith, just add `.button` to the element and it should work as expected.
+For `input`, valid `type`s are `button`, `submit`, `reset`, and `file`. If you're using a newer tag that isn't supported by Monolith, just add `.button` to the element and it should work as expected.
 
 ### Block button
 
@@ -39,7 +39,7 @@ You can remove, edit, or add extra sizes to fit your needs.
 
 In the `$button-types` map, you can find some pre-made button types, like primary, secondary, and tertiary buttons. Like with `$button-sizes`, you can remove, edit, or add new ones if you want.
 
-This should make it easier to quickly make new buttons with explicit `:focus`, `:active`, `:hover` styling.
+This should make it easier to quickly make new buttons with explicit `:focus`, `:active`, and `:hover` styling.
 
 ```html
 <button class=“primary”>Primary Button</button>
@@ -49,9 +49,9 @@ This should make it easier to quickly make new buttons with explicit `:focus`, `
 <button class=“inverted-outline”>Inverted Outline Button</button>
 ```
 
-### Status Buttons
+#### Status Buttons
 
-Also in `$button-types`, you can find status buttons. By default, there are four: `success`, `notice`, `destroy`, and `warning`. If anything, they’ll give you an idea of how to create more buttons in this pattern.
+Also in the same map, you can find status buttons. By default, there are four: `success`, `notice`, `destroy`, and `warning`. If anything, they’ll give you an idea of how to create more buttons in this pattern.
 
 ```html
 <button class=“success”>Button</button>
@@ -62,7 +62,7 @@ Also in `$button-types`, you can find status buttons. By default, there are four
 
 ### Links
 
-In addition to having access to button styling, you can do the same for your links. Then write links like you normally would:
+In addition to having access to button styling, you can do the same for your `<a>` elements. Then write links like you normally would:
 
 ```html
 <a>Just a link!</a>

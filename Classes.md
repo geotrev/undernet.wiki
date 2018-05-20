@@ -1,9 +1,9 @@
-Along with Monolith’s component core includes several helper classes for handling certain cases of accessibility, typography, and visibility.
+Along with Monolith’s element library includes several helper classes for handling certain cases of accessibility, typography, and visibility.
 
 ### Typography
 
-* `.has-sans-font`: Sets the container’s font family to your global sans-serif.
-* `.has-serif-font`: Sets the container’s font family to your global serif font.
+* `.has-sans-font`: Sets the container’s font family to `$global-font-sans`.
+* `.has-serif-font`: Sets the container’s font family to `$global-font-serif`.
 * `.has-center-text`: Sets the container and its children to have `text-align: center`.
 * `.has-left-text`: Sets the container and its children to have `text-align: left;`.
 * `.has-right-text`: Sets the container and its children to have `text-align: right;`.
@@ -16,7 +16,7 @@ Along with Monolith’s component core includes several helper classes for handl
 
 ### Display at breakpoint
 
-To override a smaller breakpoint visibility modifier, use one at a larger breakpoint. 
+To override a smaller breakpoint visibility modifier, use one at a larger breakpoint.
 
 `SIZE` = breakpoint name. E.g., `small`, `medium`, etc.
 
