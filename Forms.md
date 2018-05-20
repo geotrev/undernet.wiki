@@ -17,16 +17,6 @@ As with buttons, forms are easy to set up and use. Use the grid component to orc
           <input type="password" id="input-2" />
         </label>
       </div>
-      <div class="medium-6 xsmall-12 columns">
-        <label for="input-3">
-          Address Ln 1
-          <input type="email" id="input-3"/>
-        </label>
-        <label for="input-4">
-          Address Ln 2
-          <input type="password" id="input-4"/>
-        </label>
-      </div>
       <div class="column">
         <input type="submit" value="Submit" />
       </div>
@@ -35,7 +25,7 @@ As with buttons, forms are easy to set up and use. Use the grid component to orc
 </form>
 ```
 
-Included is also the option to create radio/checkbox rows or columns.
+Included is also the option to create radio/checkbox rows or columns with the corresponding class name: `radio-row`, `radio-column`, `checkbox-row`, or `checkbox-column`.
 
 ```html
 <form>
