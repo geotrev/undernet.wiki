@@ -9,6 +9,10 @@ Monolith is a set of configurable components, so the most effective way to use i
 [Download CSS](https://github.com/geotrev/getmonolith.io/raw/master/dist/monolith-css.zip)
 [Download JS](https://github.com/geotrev/getmonolith.io/raw/master/dist/monolith-js.zip)
 
+[Download SCSS (prerelease)](https://github.com/geotrev/getmonolith.io/raw/develop/dist/monolith-scss.zip)
+[Download CSS (prerelease)](https://github.com/geotrev/getmonolith.io/raw/develop/dist/monolith-css.zip)
+[Download JS (prerelease)](https://github.com/geotrev/getmonolith.io/raw/develop/dist/monolith-js.zip)
+
 #### Contents
 
 ```
@@ -32,7 +36,7 @@ The easiest option for setup is to import directly. You can still edit the confi
 
 #### SCSS
 
-SCSS import or use `<link />` in HTML:
+SCSS import or add a `<link>` in your `<head>` tag:
 
 ```sass
 // import scss if you are including config changes, otherwise css works too:
@@ -60,6 +64,8 @@ Monolith.start()
 Monolith.COMPONENT_NAME().start()
 ```
 
+_Note: if you use the npm package, replace `path/to/monolith` with `monolith-suite`._
+
 Or...
 
 ```html
@@ -73,7 +79,7 @@ Or...
 </script>
 ```
 
-Worth noting is that Monolith does not run simply from importing or requiring the file. You specifically need to call `start`, either for all components or the components you need via `Monolith.COMPONENT_NAME().start()`.
+_Note: Monolith does not run simply from importing or requiring the file. You specifically need to call its `start()` method._
 
 ### Advanced
 
